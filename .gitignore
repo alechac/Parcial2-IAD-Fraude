@@ -1,0 +1,22 @@
+# Dataset (pesa ~150 MB: GitHub no acepta archivos de más de 100 MB)
+/creditcard.csv
+
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+
+# Archivos temporales de Python y Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Configuración del editor y del sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de Office (si dejan la presentación en la carpeta)
+~$*

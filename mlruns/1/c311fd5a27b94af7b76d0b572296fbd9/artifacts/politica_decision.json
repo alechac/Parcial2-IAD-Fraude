@@ -1,0 +1,10 @@
+{
+  "umbral_alerta": 0.03,
+  "umbral_bloqueo": 0.40147355784809163,
+  "monto_grande": 364.25,
+  "reglas": [
+    "p < umbral_alerta -> Aprobar",
+    "p >= umbral_bloqueo y monto < monto_grande -> Bloquear",
+    "resto de las alertas -> Verificar con el cliente"
+  ]
+}
